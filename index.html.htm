@@ -1,0 +1,125 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Curriculum Vitae — Muhammad Haziq</title>
+  <style>
+    :root{
+      --bg:#f4f7fb;
+      --card:#ffffff;
+      --accent:#0b74de;
+      --muted:#6b7280;
+      --radius:12px;
+      --max-width:900px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    html,body{height:100%;margin:0;background:var(--bg);color:#111}
+    .container{
+      max-width:var(--max-width);margin:36px auto;padding:28px;
+    }
+    .card{
+      display:grid;grid-template-columns:260px 1fr;gap:28px;background:var(--card);border-radius:var(--radius);box-shadow:0 8px 30px rgba(13,38,59,0.06);overflow:hidden;
+    }/* SIDEBAR */
+.sidebar{background:linear-gradient(180deg,rgba(11,116,222,0.06),transparent);padding:28px}
+.photo{width:160px;height:160px;border-radius:14px;overflow:hidden;margin:0 auto 14px;box-shadow:0 6px 18px rgba(11,116,222,0.12)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.name{font-size:20px;font-weight:700;text-align:center;margin:6px 0}
+.designation{font-size:13px;color:var(--muted);text-align:center;margin-bottom:14px}
+.contact{font-size:13px;color:var(--muted);line-height:1.6}
+.section-title{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:0.9px;margin:18px 0 8px}
+.hobbies ul{padding-left:18px;margin:0}
+.hobbies li{margin-bottom:6px}
+
+/* MAIN */
+.main{padding:28px}
+.heading-row{display:flex;align-items:center;justify-content:space-between}
+.heading-row h2{margin:0}
+table{width:100%;border-collapse:collapse;margin-top:8px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #eef3fb}
+th{background:linear-gradient(90deg, rgba(11,116,222,0.06), transparent);font-weight:600}
+.projects .project{margin-bottom:14px}
+.project .meta{font-size:13px;color:var(--muted)}
+
+/* Responsive */
+@media (max-width:720px){
+  .card{grid-template-columns:1fr;}
+  .sidebar{display:flex;flex-direction:row;gap:14px;align-items:center}
+  .photo{width:96px;height:96px}
+  .main{padding:16px}
+  .sidebar .contact{display:none}
+}
+
+/* Print friendly */
+@media print{
+  body{background:white}
+  .container{margin:0;padding:0}
+  .card{box-shadow:none}
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <aside class="sidebar">
+        <div class="photo" title="Muhammad Haziq Photo">
+          <img src="file:///C:/Users/star/Desktop/mypic.jpg">
+        </div>
+        <div>
+          <div class="name">Muhammad Haziq</div>
+          <div class="designation">Student</div>
+        </div><div class="section-title">Contact</div>
+    <div class="contact">
+      Email: <a href="mailto:muhammadhaziq1136@gmail.com">muhammadhaziq1136@gmail.com</a><br>
+      Phone: +92 325 9419099<br>
+      Location: Lahore, Pakistan
+    </div>
+
+    <div class="section-title">Hobbies</div>
+    <div class="hobbies">
+      <ul>
+        <li>Reading</li>
+        <li>Coding small projects</li>
+        <li>Walking / Fitness</li>
+      </ul>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="heading-row">
+      <h2>Curriculum Vitae</h2>
+      <div style="color:var(--muted);font-size:13px">Last updated: October 26, 2025</div>
+    </div>
+
+    <section>
+      <h3 class="section-title" style="margin-top:18px">Education</h3>
+      <table>
+        <thead>
+          <tr><th>Level</th><th>Institution</th><th>Year</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Matric</td><td>Society Public School</td><td>2023</td></tr>
+          <tr><td>Inter</td><td>GCU</td><td>2025</td></tr>
+          <tr><td>University</td><td>FAST</td><td>2025 — Present</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="projects">
+      <h3 class="section-title">Projects</h3>
+      <p style="color:var(--muted);margin:0">None</p>
+    </section>
+
+    <section style="margin-top:18px">
+      <h3 class="section-title">Skills</h3>
+      <p style="margin:6px 0;color:var(--muted)">HTML • CSS • Basic JavaScript • Problem solving • Microsoft Office</p>
+    </section>
+
+  </main>
+</div>
+
+  </div>
+</body>
+</html>
